@@ -78,7 +78,7 @@ E.g., `sg-kick "group rule violation" @him @her ...`
 
 ### Platform/Status
 
-- Was initially considered for [wechaty/go-wechaty](https://github.com/wechaty/go-wechaty/issues/21)
+- Was initially considered for [wechaty/go-wechaty](https://github.com/wechaty/go-wechaty/issues/21) (_payware_)
 - But it's been over a year now, and `go-wechaty` is still far from ready to use
-- So I'm currently targeting [`openwechat`](https://github.com/eatMoreApple/openwechat/) instead
+- So I'm currently targeting [`openwechat`](https://github.com/eatMoreApple/openwechat/) instead (_freeware_)
 - Implemented [DB data structure ver 1.00 ER-Diagram can be found here](https://gist.githubusercontent.com/suntong/3ca1c222350abd6042994273e97e629e/raw/bf556782e549776950a03721f642bd957b14c27b/QuickDBD-export.svg)
