@@ -2,4 +2,4 @@ Welcome to the wxsg wiki!
 
 See 
 
-- Plan
+- [Plan](https://github.com/suntong/wxsg/wiki/Plan)
